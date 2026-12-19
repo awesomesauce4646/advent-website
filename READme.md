@@ -1,6 +1,7 @@
 # Advent Website
 
 A festive website!
+<img width="792" height="490" alt="image" src="https://github.com/user-attachments/assets/13d38953-aa54-4810-81df-332bd8900fc5" />
 
 # Features:
 
